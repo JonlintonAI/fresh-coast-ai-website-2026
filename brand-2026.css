@@ -15,6 +15,7 @@
 
 /* ---- TOKENS (override) ---- */
 :root{
+  --lake:#246a89;
   --sand:#D97757;
   --sand-deep:#B85A3D;
   --mono:'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,monospace;
@@ -187,7 +188,7 @@ section[style*="background:var(--ink)"] .section-label{
   color:var(--lake);
   font-family:var(--serif);
 }
-.page-hero h1 em,.principles h2 em,.dark-section h2 em{color:var(--wave)}
+.page-hero h1 em,.hero h1 em,.principles h2 em,.dark-section h2 em{color:var(--wave)}
 
 /* ============================================================
    BUTTONS — pill, lake hover-deepens
@@ -238,7 +239,22 @@ footer.footer .footer-nav-col h4{
   font-weight:500!important;
   color:var(--wave)!important;
 }
-footer.footer .footer-contact a{color:var(--wave)!important}
+footer.footer .footer-nav-col a,
+footer.footer .footer-social a,
+footer.footer .footer-copy,
+footer.footer .footer-version { color: #c2d0db; }
+footer.footer .footer-nav-col a:hover,
+footer.footer .footer-nav-col a:focus-visible { color: #fff; }
+footer.footer .footer-contact > div:not(.footer-contact-label) {
+  color: #c2d0db !important; /* Location text has an inline color on older pages. */
+}
+footer.footer .footer-contact a { color: var(--wave) !important; }
+footer.footer .footer-contact a,
+.breadcrumb a,
+.author-bio p a {
+  text-decoration: underline;
+  text-underline-offset: .16em;
+}
 footer.footer .footer-cta{
   background:var(--lake)!important;
   color:#fff!important;
@@ -269,7 +285,7 @@ footer.footer .footer-contact::before{
   line-height:1.5;
 }
 footer.footer .footer-version{
-  color:rgba(255,255,255,.35);
+  color:#c2d0db;
   font-family:var(--mono);
 }
 
@@ -319,4 +335,13 @@ details.faq-item > summary:focus-visible {
 }
 details.faq-item > summary::-webkit-details-marker {
   display: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .fade-up, .fade-up.visible {
+    opacity: 1;
+    transform: none;
+    animation: none;
+    transition: none;
+  }
 }
