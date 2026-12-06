@@ -41,7 +41,14 @@ section{padding:6rem 2rem}.section-inner{max-width:var(--max-w);margin:0 auto}.s
 .scope-note{display:inline-flex;align-items:center;gap:.5rem;background:var(--white);border:1px solid var(--mist);border-radius:8px;padding:.5rem 1rem;font-size:.82rem;color:var(--steel);margin-bottom:2.5rem}
 .scope-note svg{width:16px;height:16px;color:var(--lake);flex-shrink:0}
 
-/* Preview cards grid */
+/* Featured sample and remaining deliverables */
+.featured-sample { margin-bottom: 2.5rem; }
+.featured-sample .preview-card-title { font-size: clamp(1.6rem, 3vw, 2.4rem); }
+.featured-sample .preview-card-takeaway { font-size: .95rem; color: #e3ebef; }
+@media (min-width: 801px) {
+  .featured-sample { display: grid; grid-template-columns: 1fr 1.2fr; }
+  .featured-sample .preview-card-header { display: flex; flex-direction: column; justify-content: center; padding: 2rem; }
+}
 .preview-grid{display:grid;grid-template-columns:1fr 1fr;gap:2.5rem}
 
 .preview-card{background:var(--white);border-radius:16px;overflow:hidden;box-shadow:0 2px 16px rgba(11,26,43,.06);border:1px solid var(--mist);transition:transform .25s var(--ease),box-shadow .25s var(--ease)}
@@ -227,7 +234,7 @@ section{padding:6rem 2rem}.section-inner{max-width:var(--max-w);margin:0 auto}.s
     <div class="fade-up">
       <div class="section-label">02 · Inside Your Deliverables</div>
       <h2 class="section-title">See the format. <em>Understand the purpose.</em></h2>
-<p style="padding:1rem 1.25rem;border-left:3px solid var(--lake);background:var(--cloud);color:var(--ink);line-height:1.65"><strong>Illustrative sample.</strong> Scores, timelines, and scenarios shown here demonstrate a format, not a client result or a guaranteed outcome. Your agreed scope sets the deliverables, depth, and schedule. <a href="how-we-work.html#pricing">See what Discovery &amp; Assessment includes</a>.</p>
+<p style="padding:1rem 1.25rem;border-left:3px solid var(--lake);background:var(--cloud);color:var(--ink);line-height:1.65"><strong>Illustrative sample.</strong> Scores, timelines, and scenarios shown here demonstrate a format, not a client result or a guaranteed outcome. Your agreed scope sets the deliverables, depth, and schedule. <a href="/how-we-work#discovery-assessment">See what Discovery &amp; Assessment includes</a>.</p>
       <p class="section-subtitle">Not slide decks full of frameworks. Practical documents built around your business, your team, and your goals.</p>
       <div class="scope-note">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4M12 8h.01"/></svg>
@@ -235,12 +242,11 @@ section{padding:6rem 2rem}.section-inner{max-width:var(--max-w);margin:0 auto}.s
       </div>
     </div>
 
-    <div class="preview-grid">
 
       <!-- 1. AI OPPORTUNITY BRIEF -->
-      <div class="preview-card fade-up stagger-1" id="opportunity-brief">
+      <div class="preview-card featured-sample fade-up" id="opportunity-brief">
         <div class="preview-card-header">
-          <div class="preview-card-badge">Discovery &amp; Assessment</div>
+          <div class="preview-card-badge">Discovery decision brief</div>
           <div class="preview-card-title">AI Opportunity Brief</div>
           <div class="preview-card-meta">
             <span>~6–10 pages</span>
@@ -282,6 +288,7 @@ section{padding:6rem 2rem}.section-inner{max-width:var(--max-w);margin:0 auto}.s
         </div>
       </div>
 
+    <div class="preview-grid">
       <!-- 2. AI READINESS REPORT -->
       <div class="preview-card fade-up stagger-2" id="readiness-report">
         <div class="preview-card-header">

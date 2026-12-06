@@ -32,3 +32,8 @@ https://www.freshcoastai.com/* https://www.freshcoast.ai/:splat 301!
 # Property management is now part of the real estate industry page.
 /industries/property-management.html  /industries/real-estate  301!
 /industries/property-management       /industries/real-estate  301!
+
+# Legacy entry points for the core pages.
+/services.html  /services  301!
+/about.html     /about     301!
+/index.html     /          301!

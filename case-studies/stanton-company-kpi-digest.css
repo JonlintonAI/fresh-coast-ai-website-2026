@@ -23,6 +23,7 @@ img{display:block;max-width:100%;height:auto}
 .case-intro h1{font-family:var(--serif);font-size:clamp(2.6rem,4.4vw,3.85rem);font-weight:400;line-height:1.08;letter-spacing:-.025em}
 .case-intro h1 em{color:var(--lake)}
 .case-deck{font-size:1.14rem;line-height:1.65;color:var(--steel);max-width:34em;margin-top:1.6rem}
+.case-result{max-width:38em;margin-top:1rem;color:var(--lake-deep)}
 .case-actions{display:flex;gap:1.5rem;align-items:center;flex-wrap:wrap;margin-top:2rem}
 a.case-button{display:inline-flex;align-items:center;justify-content:center;gap:.8rem;padding:.85rem 1.4rem;color:#fff;background:var(--lake);border-radius:999px;border:0;text-decoration:none;font-size:.94rem;font-weight:500;line-height:1.5}
 a.case-button:hover{color:#fff;background:var(--lake-deep)}

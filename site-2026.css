@@ -35,3 +35,39 @@
 
 .book-intro{padding:56px 0 24px}.book-intro h1{font-size:clamp(2.3rem,4vw,3.6rem);margin:16px 0 22px}.book-intro .lede{max-width:760px}.book-calendar{padding:12px 0 60px}#cal-inline-intro{width:100%;min-height:700px;overflow:auto}.book-fallback{margin-top:24px;font-size:.95rem}.book-fallback a{color:var(--lake);text-decoration:underline}
 @media(max-width:540px){.book-intro{padding-top:36px}#cal-inline-intro{min-height:820px}.book-calendar{padding-bottom:40px}}
+
+/* Homepage offer and client result */
+.home-hero { padding: clamp(2rem, 4vw, 3.5rem) 0 1.5rem; }
+.home-hero h1 { max-width: 30ch; text-wrap: balance; }
+.home-hero .lede { max-width: 78ch; margin-top: 1.15rem; }
+.home-hero .actions { margin-top: 1.45rem; }
+.offer-line { margin-top: 1rem; color: #d4e0e8; font-size: .9rem; }
+.offer-line a { color: #c4e9ed; white-space: nowrap; }
+.hero-proof {
+  width: fit-content; margin-top: 1rem; padding: .5rem .9rem;
+  border-left: 2px solid #82ced8; background: #233d50; color: white; font-size: .95rem;
+}
+.founder-row {
+  display: flex; align-items: center; flex-wrap: wrap; gap: .75rem 1rem;
+  border-top: 1px solid #446074; padding-top: 1.1rem; margin-top: 1.6rem;
+}
+.founder-row img { width: 46px; height: 55px; object-fit: cover; border-radius: 3px; }
+.founder-row h2 { font-size: 1.3rem; line-height: 1.2; }
+.founder-row p, .founder-row .text-link { font-size: .85rem; }
+.founder-row p { color: #d4e0e8; }
+.founder-row .text-link { margin-left: auto; }
+.offer-outcome { margin-top: 1.2rem; }
+.offer-timing { font-weight: 500; }
+@media (max-width: 540px) {
+  .home-hero { padding: 1.5rem 0; }
+  .home-hero .eyebrow { margin-bottom: .8rem; }
+  .home-hero h1 { font-size: clamp(2.1rem, 9.4vw, 2.8rem); }
+  .home-hero .lede { margin-top: 1rem; font-size: 1rem; line-height: 1.48; }
+  .home-hero .actions { margin-top: 1.1rem; gap: .65rem; }
+  .home-hero .btn { padding: .7rem 1rem; }
+  .home-hero .offer-line { font-size: .8rem; letter-spacing: -.012em; }
+  .home-hero .hero-proof { font-size: .85rem; }
+  .founder-row { display: grid; grid-template-columns: auto 1fr; gap: .15rem .8rem; }
+  .founder-row img { grid-row: span 2; }
+  .founder-row .text-link { grid-column: 2; margin-left: 0; }
+}
