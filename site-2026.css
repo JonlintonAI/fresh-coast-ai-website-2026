@@ -56,6 +56,7 @@
 .founder-row p, .founder-row .text-link { font-size: .85rem; }
 .founder-row p { color: #d4e0e8; }
 .founder-row .text-link { margin-left: auto; }
+.case-feature .case-links { display: flex; flex-wrap: wrap; column-gap: 1.75rem; }
 .offer-outcome { margin-top: 1.2rem; }
 .offer-timing { font-weight: 500; }
 @media (max-width: 540px) {
